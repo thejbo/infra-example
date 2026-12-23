@@ -3,10 +3,10 @@ tmp  := /tmp
 bins := terramate tofu tofu-ls tofu-wrapper
 
 # https://github.com/terramate-io/terramate/releases
-terramate_version     := 0.17.3
+terramate_version     := 0.17.4
 
 # https://github.com/opentofu/opentofu/releases
-opentofu_version      := 1.13.1
+opentofu_version      := 1.13.13
 
 # https://github.com/opentofu/tofu-ls/releases
 tofu_ls_version       := 0.5.3
